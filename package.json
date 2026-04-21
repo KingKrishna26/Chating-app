@@ -1,0 +1,17 @@
+{
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.17.1",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.1.14"
+  },
+  "scripts": {
+    "start": "concurrently \"cd project_chat_application-master/server && npm start\" \"cd project_chat_application-master/client && npm start\"",
+    "install-server": "cd project_chat_application-master/server && npm install",
+    "install-client": "cd project_chat_application-master/client && npm install",
+    "install-all": "npm install && npm run install-server && npm run install-client"
+  }
+}
